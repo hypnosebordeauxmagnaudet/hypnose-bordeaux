@@ -36,22 +36,24 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="./styles.css?v=6">
+    <link rel="stylesheet" href="./styles.css?v=7">
 </head>
 <body>
 
     <!-- NAVIGATION -->
     <nav class="navbar" role="navigation" aria-label="Navigation principale">
-        <div class="nav-brand">
-            <a href="index.html" style="color: inherit; text-decoration: none;">Sophie Magnaudet</a>
-            <div class="nav-contact-group">
-                <a href="tarifs-contact.html" class="nav-rdv-btn">Prendre RDV</a>
-            </div>
+        <a href="index.html" class="nav-brand">
+            <img src="assets/logo-mark.svg" alt="" class="nav-logo-mark" width="30" height="30">
+            <span class="nav-brand-text">Sophie Magnaudet</span>
+        </a>
+
+        <div class="nav-mobile-actions">
+            <a href="tarifs-contact.html#rdv" class="nav-rdv-btn">Prendre RDV</a>
+            <button class="hamburger" id="hamburger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
-        <button class="hamburger" id="hamburger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
+
         <ul class="nav-links" id="nav-menu">
             <li><a href="index.html#approche">Mon Approche</a></li>
             <li><a href="index.html#domaines">Domaines</a></li>
@@ -66,11 +68,11 @@
     <header class="blog-header">
         <div class="container">
             <a href="index.html" class="back-home">← Retour à l'accueil</a>
-            <h1 class="section-title">Inspirations &amp; Ressources</h1>
-            <p class="section-subtitle">Retrouvez mes articles pour comprendre comment l'hypnose et l'EMDR peuvent vous accompagner au quotidien.</p>
-            <div class="text-center">
-                <p class="glass-author" style="font-size: 1.05rem; font-style: italic;">« Je vais à l'essentiel, en profondeur, avec un brin d'humour, parce qu'avancer peut aussi être léger. » — Sophie</p>
-            </div>
+            <h1 class="section-title" style="margin-bottom: 0.75rem;">Inspirations &amp; Ressources</h1>
+            <p class="section-subtitle" style="margin-bottom: 1rem;">Retrouvez mes articles pour comprendre comment l'hypnose et l'EMDR peuvent vous accompagner au quotidien.</p>
+            <p style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-style: italic; color: var(--color-primary-dark); max-width: 580px; margin: 0 auto;">
+                « Je vais à l'essentiel, en profondeur, avec un brin d'humour, parce qu'avancer peut aussi être léger. » — Sophie
+            </p>
         </div>
     </header>
 
@@ -79,118 +81,140 @@
         <div class="container">
             <div class="blog-grid" id="blog-grid">
                 <!-- Article 8 (Nouveau : Sommeil) -->
-                <article class="blog-card glass-card is-new">
-                    <div class="new-badge">Nouveau</div>
-                    <span class="blog-tag">Sommeil</span>
-                    <h3>Retrouver un Sommeil Serein avec l'Hypnose et l'EMDR</h3>
-                    <p>Insomnies, réveils nocturnes, mental qui tourne en boucle ? Découvrez comment l'hypnose et l'EMDR aident à apaiser l'esprit pour retrouver des nuits réparatrices.</p>
-                    <a href="blog/retrouver-sommeil-hypnose-emdr.html" class="read-more-btn">Lire l'article →</a>
+                <article class="blog-card is-new">
+                    <div class="blog-cover">
+                        <span class="new-badge">Nouveau</span>
+                        <img src="assets/blog-sommeil.jpg" alt="Ambiance apaisante pour retrouver un sommeil serein" width="900" height="502" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-tag">Sommeil</span>
+                        <h3>Retrouver un Sommeil Serein avec l'Hypnose et l'EMDR</h3>
+                        <p>Insomnies, réveils nocturnes, mental qui tourne en boucle ? Découvrez comment l'hypnose et l'EMDR aident à apaiser l'esprit pour retrouver des nuits réparatrices.</p>
+                        <a href="blog/retrouver-sommeil-hypnose-emdr.html" class="read-more-btn">Lire l'article →</a>
+                    </div>
                 </article>
 
                 <!-- Article 7 (Confiance en soi) -->
-                <article class="blog-card glass-card">
-                    <span class="blog-tag">Confiance en soi</span>
-                    <h3>Retrouver Confiance en Soi avec l'Hypnose et l'EMDR</h3>
-                    <p>Le manque de confiance n'est pas une fatalité. Découvrez comment ces approches agissent à la racine pour vous libérer.</p>
-                    <a href="blog/confiance-en-soi-hypnose.html" class="read-more-btn">Lire l'article →</a>
+                <article class="blog-card">
+                    <div class="blog-cover">
+                        <img src="assets/blog-confiance.jpg" alt="Équilibre et sérénité pour retrouver confiance en soi" width="900" height="502" loading="lazy">
+                    </div>
+                    <div class="blog-card-body">
+                        <span class="blog-tag">Confiance en soi</span>
+                        <h3>Retrouver Confiance en Soi avec l'Hypnose et l'EMDR</h3>
+                        <p>Le manque de confiance n'est pas une fatalité. Découvrez comment ces approches agissent à la racine pour vous libérer.</p>
+                        <a href="blog/confiance-en-soi-hypnose.html" class="read-more-btn">Lire l'article →</a>
+                    </div>
                 </article>
 
                 <!-- Article 6 (Phobies) -->
-                <article class="blog-card glass-card">
-                    <span class="blog-tag">Traumatismes</span>
-                    <h3>Phobies et Peurs Paniques : Et si vous repreniez le pouvoir ?</h3>
-                    <p>Peur de l'avion, des araignées, ou de parler en public ? Découvrez comment l'Hypnose et l'EMDR désactivent ces réactions automatiques.</p>
-                    <div class="inline-article" id="art-6" style="display:none">
-                        <div class="inline-article-body">
-                            <p>Une phobie, c'est comme une alarme incendie qui se déclenche alors qu'il n'y a pas de feu. Votre cerveau s'emballe et envoie un signal de survie face à une situation qui n'est pas réellement dangereuse.</p>
-                            <h4>Pourquoi ça ne part pas tout seul ?</h4>
-                            <p>Parce que la phobie est logée dans votre cerveau émotionnel (limbique). Vous avez beau vous dire rationnellement que « l'avion est le moyen de transport le plus sûr », votre corps, lui, réagit autrement.</p>
-                            <h4>L'Hypnose et l'EMDR : le duo gagnant</h4>
-                            <p><strong>1. L'EMDR pour désensibiliser le souvenir source</strong><br>Souvent, une phobie est liée à un événement passé mal « digéré ». L'EMDR permet de retraiter cette information pour que le cerveau comprenne que le danger est terminé.</p>
-                            <p><strong>2. L'Hypnose pour reprogrammer la réaction</strong><br>En état d'hypnose, nous apprenons à votre inconscient à rester calme et en sécurité dans les situations qui posaient problème.</p>
-                            <p>Changer est possible, et souvent plus accessible qu'on ne l'imagine.</p>
+                <article class="blog-card">
+                    <div class="blog-card-body">
+                        <span class="blog-tag">Traumatismes</span>
+                        <h3>Phobies et Peurs Paniques : Et si vous repreniez le pouvoir ?</h3>
+                        <p>Peur de l'avion, des araignées, ou de parler en public ? Découvrez comment l'Hypnose et l'EMDR désactivent ces réactions automatiques.</p>
+                        <div class="inline-article" id="art-6" style="display:none">
+                            <div class="inline-article-body">
+                                <p>Une phobie, c'est comme une alarme incendie qui se déclenche alors qu'il n'y a pas de feu. Votre cerveau s'emballe et envoie un signal de survie face à une situation qui n'est pas réellement dangereuse.</p>
+                                <h4>Pourquoi ça ne part pas tout seul ?</h4>
+                                <p>Parce que la phobie est logée dans votre cerveau émotionnel (limbique). Vous avez beau vous dire rationnellement que « l'avion est le moyen de transport le plus sûr », votre corps, lui, réagit autrement.</p>
+                                <h4>L'Hypnose et l'EMDR : le duo gagnant</h4>
+                                <p><strong>1. L'EMDR pour désensibiliser le souvenir source</strong><br>Souvent, une phobie est liée à un événement passé mal « digéré ». L'EMDR permet de retraiter cette information pour que le cerveau comprenne que le danger est terminé.</p>
+                                <p><strong>2. L'Hypnose pour reprogrammer la réaction</strong><br>En état d'hypnose, nous apprenons à votre inconscient à rester calme et en sécurité dans les situations qui posaient problème.</p>
+                                <p>Changer est possible, et souvent plus accessible qu'on ne l'imagine.</p>
+                            </div>
                         </div>
+                        <button onclick="toggleInline('art-6', this)" class="read-more-btn">Lire l'article →</button>
                     </div>
-                    <button onclick="toggleInline('art-6', this)" class="read-more-btn">Lire l'article →</button>
                 </article>
 
                 <!-- Article 3 (Associer Hypnose/EMDR) -->
-                <article class="blog-card glass-card">
-                    <span class="blog-tag">Approche Globale</span>
-                    <h3>Associer Hypnose et EMDR pour un Accompagnement Complet</h3>
-                    <p>Pourquoi choisir ? L'alliance de l'hypnose et de l'EMDR débloque les situations les plus ancrées.</p>
-                    <div class="inline-article" id="art-3" style="display:none">
-                        <div class="inline-article-body">
-                            <p>L'hypnose prépare l'esprit, installe la sécurité et mobilise vos ressources, tandis que l'EMDR permet de retraiter le traumatisme ou le blocage émotionnel en profondeur. Combinées, ces deux méthodes se renforcent mutuellement pour un changement durable.</p>
+                <article class="blog-card">
+                    <div class="blog-card-body">
+                        <span class="blog-tag">Approche Globale</span>
+                        <h3>Associer Hypnose et EMDR pour un Accompagnement Complet</h3>
+                        <p>Pourquoi choisir ? L'alliance de l'hypnose et de l'EMDR débloque les situations les plus ancrées.</p>
+                        <div class="inline-article" id="art-3" style="display:none">
+                            <div class="inline-article-body">
+                                <p>L'hypnose prépare l'esprit, installe la sécurité et mobilise vos ressources, tandis que l'EMDR permet de retraiter le traumatisme ou le blocage émotionnel en profondeur. Combinées, ces deux méthodes se renforcent mutuellement pour un changement durable.</p>
+                            </div>
                         </div>
+                        <button onclick="toggleInline('art-3', this)" class="read-more-btn">Lire l'article →</button>
                     </div>
-                    <button onclick="toggleInline('art-3', this)" class="read-more-btn">Lire l'article →</button>
                 </article>
 
                 <!-- Article 4 (Bien-être) -->
-                <article class="blog-card glass-card">
-                    <span class="blog-tag">Bien-être</span>
-                    <h3>Optimisez votre bien-être avec l'hypnose et l'EMDR</h3>
-                    <p>Découvrez comment ces deux pratiques transforment votre rapport au stress et à vos émotions.</p>
-                    <div class="inline-article" id="art-4" style="display:none">
-                        <div class="inline-article-body">
-                            <p>Réduction du stress, sommeil apaisé, confiance en soi... L'accompagnement par l'hypnose et l'EMDR aide à sortir des mécanismes automatiques pour retrouver plus de sérénité dans votre quotidien.</p>
+                <article class="blog-card">
+                    <div class="blog-card-body">
+                        <span class="blog-tag">Bien-être</span>
+                        <h3>Optimisez votre bien-être avec l'hypnose et l'EMDR</h3>
+                        <p>Découvrez comment ces deux pratiques transforment votre rapport au stress et à vos émotions.</p>
+                        <div class="inline-article" id="art-4" style="display:none">
+                            <div class="inline-article-body">
+                                <p>Réduction du stress, sommeil apaisé, confiance en soi... L'accompagnement par l'hypnose et l'EMDR aide à sortir des mécanismes automatiques pour retrouver plus de sérénité dans votre quotidien.</p>
+                            </div>
                         </div>
+                        <button onclick="toggleInline('art-4', this)" class="read-more-btn">Lire l'article →</button>
                     </div>
-                    <button onclick="toggleInline('art-4', this)" class="read-more-btn">Lire l'article →</button>
                 </article>
             </div>
 
             <!-- SECTION ARCHIVES -->
-            <div class="archive-section text-center" style="margin-top: 4rem;">
+            <div class="archive-section text-center" style="margin-top: 3rem;">
                 <button id="toggle-archive-btn" class="btn btn-outline">Voir plus d'articles (Archives)</button>
 
-                <div id="archives-container" style="display: none; margin-top: 3rem; text-align: left;">
+                <div id="archives-container" style="display: none; margin-top: 2.5rem; text-align: left;">
                     <div class="blog-grid">
                         <!-- Article 5 (Grignotage) -->
-                        <article class="blog-card glass-card">
-                            <span class="blog-tag">Comportements</span>
-                            <h3>Grignotage : Et si vous lâchiez enfin vos automatismes ?</h3>
-                            <p>Et si on traitait la source émotionnelle de l'envie plutôt que de lutter contre le contenu de l'assiette ?</p>
-                            <div class="inline-article" id="art-5" style="display:none">
-                                <div class="inline-article-body">
-                                    <p>Le grignotage, c'est souvent un « doudou » émotionnel. On se tourne vers le sucre ou le gras parce qu'ils agissent comme un réconfort immédiat.</p>
-                                    <p>L'EMDR et l'Hypnose permettent de dénouer ce mécanisme en retravaillant le besoin à la source.</p>
-                                    <h4>3 astuces pour commencer :</h4>
-                                    <ul>
-                                        <li><strong>La pause de 5 minutes :</strong> attendez que l'envie passe.</li>
-                                        <li><strong>Identifiez le besoin :</strong> faim ou émotion ?</li>
-                                        <li><strong>Changez d'air :</strong> rompez le rituel !</li>
-                                    </ul>
+                        <article class="blog-card">
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Comportements</span>
+                                <h3>Grignotage : Et si vous lâchiez enfin vos automatismes ?</h3>
+                                <p>Et si on traitait la source émotionnelle de l'envie plutôt que de lutter contre le contenu de l'assiette ?</p>
+                                <div class="inline-article" id="art-5" style="display:none">
+                                    <div class="inline-article-body">
+                                        <p>Le grignotage, c'est souvent un « doudou » émotionnel. On se tourne vers le sucre ou le gras parce qu'ils agissent comme un réconfort immédiat.</p>
+                                        <p>L'EMDR et l'Hypnose permettent de dénouer ce mécanisme en retravaillant le besoin à la source.</p>
+                                        <h4>3 astuces pour commencer :</h4>
+                                        <ul>
+                                            <li><strong>La pause de 5 minutes :</strong> attendez que l'envie passe.</li>
+                                            <li><strong>Identifiez le besoin :</strong> faim ou émotion ?</li>
+                                            <li><strong>Changez d'air :</strong> rompez le rituel !</li>
+                                        </ul>
+                                    </div>
                                 </div>
+                                <button onclick="toggleInline('art-5', this)" class="read-more-btn">Lire l'article →</button>
                             </div>
-                            <button onclick="toggleInline('art-5', this)" class="read-more-btn">Lire l'article →</button>
                         </article>
 
                         <!-- Article 2 -->
-                        <article class="blog-card glass-card">
-                            <span class="blog-tag">Traumatismes</span>
-                            <h3>Thérapie brève EMDR à Bordeaux : un accompagnement ciblé</h3>
-                            <p>L'EMDR est une technique reconnue pour cibler et désactiver les charges émotionnelles lourdes.</p>
-                            <div class="inline-article" id="art-2" style="display:none">
-                                <div class="inline-article-body">
-                                    <p>L'EMDR utilise la stimulation bilatérale pour aider le cerveau à retraiter des événements passés qui continuent d'impacter votre présent.</p>
+                        <article class="blog-card">
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Traumatismes</span>
+                                <h3>Thérapie brève EMDR à Bordeaux : un accompagnement ciblé</h3>
+                                <p>L'EMDR est une technique reconnue pour cibler et désactiver les charges émotionnelles lourdes.</p>
+                                <div class="inline-article" id="art-2" style="display:none">
+                                    <div class="inline-article-body">
+                                        <p>L'EMDR utilise la stimulation bilatérale pour aider le cerveau à retraiter des événements passés qui continuent d'impacter votre présent.</p>
+                                    </div>
                                 </div>
+                                <button onclick="toggleInline('art-2', this)" class="read-more-btn">Lire l'article →</button>
                             </div>
-                            <button onclick="toggleInline('art-2', this)" class="read-more-btn">Lire l'article →</button>
                         </article>
 
                         <!-- Article 1 -->
-                        <article class="blog-card glass-card">
-                            <span class="blog-tag">Maternité</span>
-                            <h3>Découvrez l'Hypno-naissance pour un Accouchement Serein</h3>
-                            <p>L'hypno-naissance est une méthode douce qui permet à la future maman d'accueillir son bébé avec confiance et sérénité.</p>
-                            <div class="inline-article" id="art-1" style="display:none">
-                                <div class="inline-article-body">
-                                    <p>Il s'agit d'un état de relaxation profonde où le corps et l'esprit sont apaisés pour vivre une naissance plus sereine.</p>
+                        <article class="blog-card">
+                            <div class="blog-card-body">
+                                <span class="blog-tag">Maternité</span>
+                                <h3>Découvrez l'Hypno-naissance pour un Accouchement Serein</h3>
+                                <p>L'hypno-naissance est une méthode douce qui permet à la future maman d'accueillir son bébé avec confiance et sérénité.</p>
+                                <div class="inline-article" id="art-1" style="display:none">
+                                    <div class="inline-article-body">
+                                        <p>Il s'agit d'un état de relaxation profonde où le corps et l'esprit sont apaisés pour vivre une naissance plus sereine.</p>
+                                    </div>
                                 </div>
+                                <button onclick="toggleInline('art-1', this)" class="read-more-btn">Lire l'article →</button>
                             </div>
-                            <button onclick="toggleInline('art-1', this)" class="read-more-btn">Lire l'article →</button>
                         </article>
                     </div>
                 </div>
@@ -198,7 +222,7 @@
         </div>
     </section>
 
-    <footer class="section footer-section" style="padding: 3.5rem 0;">
+    <footer class="section footer-section" style="padding: 3.25rem 0;">
         <div class="container text-center">
             <address class="footer-address" style="margin-top: 0;">
                 <strong>📍 Mon Cabinet :</strong> 128 cours de la Somme, 33800 Bordeaux
@@ -214,8 +238,19 @@
         </div>
     </footer>
 
+    <!-- BARRE FIXE BAS D'ÉCRAN SMARTPHONE -->
+    <div class="mobile-sticky-bar" aria-label="Actions rapides mobile">
+        <a href="tel:0612494177" class="mobile-sticky-btn mobile-sticky-call">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Appeler
+        </a>
+        <a href="tarifs-contact.html#rdv" class="mobile-sticky-btn mobile-sticky-rdv">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Prendre RDV
+        </a>
+    </div>
+
     <script>
-        // Menu Hamburger
         const hamburgerBtn = document.getElementById('hamburger-btn');
         const navMenu = document.getElementById('nav-menu');
         if (hamburgerBtn && navMenu) {
@@ -225,7 +260,6 @@
             });
         }
 
-        // Toggle Archives
         const toggleArchiveBtn = document.getElementById('toggle-archive-btn');
         const archivesContainer = document.getElementById('archives-container');
         if (toggleArchiveBtn && archivesContainer) {
@@ -240,7 +274,6 @@
             });
         }
 
-        // Toggle articles inline
         function toggleInline(id, btn) {
             const art = document.getElementById(id);
             if (!art) return;
