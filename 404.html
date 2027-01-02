@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <title>Page introuvable — Sophie Magnaudet | Hypnose &amp; EMDR Bordeaux</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="stylesheet" href="/styles.css?v=7">
+    <script>
+        (function () {
+            var p = decodeURIComponent(window.location.pathname).toLowerCase().replace(/\/+$/, '');
+            var map = {
+                '/services': '/hypnose-bordeaux.html',
+                '/emdr': '/emdr-bordeaux.html',
+                '/votre-hypnotherapeute': '/sophie-magnaudet.html',
+                '/tarifs-et-contact': '/tarifs-contact.html',
+                '/blog': '/blog.html',
+                '/domaines-application': '/#domaines',
+                '/domaines-application/perdre-du-poids': '/blog/rapport-au-poids-hypnose-bordeaux.html',
+                '/perdre-du-poids': '/blog/rapport-au-poids-hypnose-bordeaux.html',
+                '/copie-de-perdre-du-poids': '/blog/rapport-au-poids-hypnose-bordeaux.html',
+                '/domaines-application/retrouver-le-sommeil': '/blog/retrouver-sommeil-hypnose-emdr.html',
+                '/retrouver-le-sommeil': '/blog/retrouver-sommeil-hypnose-emdr.html',
+                '/domaines-application/confiance-en-soi': '/blog/confiance-en-soi-hypnose.html',
+                '/applications-particulires': '/blog/hypnose-enfants-adolescents-bordeaux.html'
+            };
+            if (map[p]) { window.location.replace('https://www.hypnose-emdr-bordeaux.com' + map[p]); return; }
+            if (p.indexOf('/post/') === 0) {
+                if (p.indexOf('emdr') !== -1 && (p.indexOf('blocage') !== -1 || p.indexOf('rapide') !== -1)) {
+                    window.location.replace('https://www.hypnose-emdr-bordeaux.com/blog/traumatismes-emdr-bordeaux.html');
+                } else {
+                    window.location.replace('https://www.hypnose-emdr-bordeaux.com/blog.html');
+                }
+            }
+        })();
+    </script>
+</head>
+<body>
+    <header class="hero-section hero-compact">
+        <div class="hero-overlay"></div>
+        <div class="hero-content text-center">
+            <h1 class="hero-title"><span class="highlight">Page déplacée ou introuvable</span></h1>
+            <p class="hero-subtitle" style="margin: 0 auto;">Le site a fait peau neuve. Retrouvez nos principales rubriques ci-dessous :</p>
+            <div class="article-cta-group" style="justify-content: center; margin-top: 2rem;">
+                <a href="/" class="btn btn-primary">Accueil</a>
+                <a href="/hypnose-bordeaux.html" class="btn btn-outline">Hypnose à Bordeaux</a>
+                <a href="/emdr-bordeaux.html" class="btn btn-outline">EMDR à Bordeaux</a>
+                <a href="/tarifs-contact.html" class="btn btn-outline">Tarifs &amp; Contact</a>
+                <a href="/blog.html" class="btn btn-outline">Le Blog</a>
+            </div>
+        </div>
+    </header>
+</body>
+</html>
